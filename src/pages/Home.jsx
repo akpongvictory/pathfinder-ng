@@ -3,10 +3,10 @@ import { useState, useEffect } from "react";
 
 function Home({ navigate }) {
   const quotes = [
-    "🔥 Believe in yourself — your future is bright!",
-    "📢 JAMB success starts with preparation!",
-    "💡 Tech skills can change your life!",
-    "🎯 The right career choice matters!",
+    "Believe in yourself — your future is bright!",
+    "JAMB success starts with preparation!",
+    "Tech skills can change your life!",
+    "The right career choice matters!",
   ];
 
   const [currentQuote, setCurrentQuote] = useState(0);

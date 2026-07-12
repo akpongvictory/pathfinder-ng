@@ -26,7 +26,7 @@ function App() {
         <div className="nav-links">
           <button onClick={() => navigate("home")}>Home</button>
           <button onClick={() => navigate("quiz")}>Quiz</button>
-          <button onClick={() => navigate("chat")}>AI</button>
+          <button onClick={() => navigate("chat")}>Ask me</button>
           <button onClick={() => navigate("mentors")}>Mentors</button>
           <button onClick={() => navigate("feed")}>Feed</button>
           <button onClick={() => navigate("community")}>Community</button>
